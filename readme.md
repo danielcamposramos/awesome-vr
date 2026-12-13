@@ -124,6 +124,7 @@ Each wave of hardware brings a rush of platforms and then a wave of shutdowns, s
 - [Positional tracking](https://en.wikipedia.org/wiki/Positional_tracking) - How a headset knows where it is. Outside-in tracking watches the headset from fixed sensors in the room; inside-out puts the cameras on the headset and has it look outward, which is why current hardware ships without base stations.
 - [Eye tracking](https://en.wikipedia.org/wiki/Eye_tracking) - In headsets it is an input and a budget: knowing where the eye is looking lets the renderer spend its pixels there.
 - [Foveated rendering](https://en.wikipedia.org/wiki/Foveated_rendering) - The technique that follows from it, rendering at full detail only where the eye is pointed. Combined with sparse rendering and learned reconstruction it can cut the pixels actually drawn by an order of magnitude.
+- [FoveaXR](https://github.com/EncidXVII/FoveaXR) - A GPL-3.0 tool by EncidXVII that adds foveated rendering to PC VR games that have none, as an OpenXR API layer and an OpenVR wrapper using variable rate shading (Direct3D 12, and Direct3D 11 on NVIDIA cards): fixed for any headset, or following the eye where the headset shares its eye tracking with PC games. In early access since November 2026; the eye-tracked mode and the Linux build, for Proton games on Direct3D 12, are experimental.
 
 ## Open standards and formats
 
@@ -171,6 +172,7 @@ Disclosure: Daniel, who maintains this list, is the registrations' change contro
 - [Envision](https://gitlab.com/gabmus/envision) - A graphical front end that builds and runs a whole Monado and WiVRn stack for you, which is the practical answer to "how do I get VR working on Linux at all".
 - [OpenComposite](https://gitlab.com/znixian/OpenOVR) - Translates OpenVR calls into OpenXR, so games written for SteamVR can run on another runtime entirely.
 - [xrdesktop](https://gitlab.freedesktop.org/xrdesktop/xrdesktop) - Collabora's project, sponsored by Valve, for using ordinary desktop environments such as GNOME and KDE inside a headset.
+- [WristXR](https://github.com/EncidXVII/WristXR) - A GPL-3.0 SteamVR overlay by EncidXVII that puts the desktop's screens and windows in the headset, with a watch on the wrist for the time, controller batteries and frame rate. In early access since November 2026: its page says the Windows build works end to end and the Linux build, on X11 and Wayland, is experimental.
 - [Stardust XR](https://github.com/StardustXR/server) - A display server for VR and AR headsets on Linux, rather than a runtime that hosts one application at a time.
 - [libsurvive](https://github.com/collabora/libsurvive) - An MIT-licensed reimplementation of Lighthouse tracking, so Vive-era trackers work without any proprietary runtime.
 - [SlimeVR](https://slimevr.dev/) - Open hardware and software for full-body tracking with inexpensive IMU trackers and no base stations.
@@ -200,6 +202,7 @@ The stereo spectator, designed by Daniel Campos Ramos in 2026, removes those and
 - [StereoKit](https://stereokit.net/) - A C# and C++ framework that targets any OpenXR runtime, from Quest and HoloLens 2 to Monado on Linux, and prioritises XR application development over general engine features.
 - [Unity XR Interaction Toolkit](https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@3.6/manual/index.html) - Unity's component-based interaction system for building VR and AR experiences.
 - [Unreal Engine OpenXR](https://dev.epicgames.com/documentation/en-us/unreal-engine/developing-for-head-mounted-experiences-with-openxr-in-unreal-engine) - Epic's documentation for head-mounted development against OpenXR rather than per-vendor plugins.
+- [PortXR](https://github.com/EncidXVII/PortXR) - A GPL-3.0 mod by EncidXVII for games made for a flat screen: it goes inside a shipped Unity, Unreal Engine (4.22 to 5.6) or Godot 4 game and renders it in stereo for any headset with an OpenXR runtime, with motion controls. In early access since November 2026; Unreal Engine support and Linux, through Proton, are experimental. The same family of mods, seen from the 3D display's side, is in [awesome-stereoscopy](https://github.com/danielcamposramos/awesome-stereoscopy#a-second-camera-per-engine).
 - [SGCT](https://github.com/sgct/sgct) - The Simple Graphics Cluster Toolkit, built for "non-standard display environments" such as domes, fisheye projection and clusters of computers: one program renders in side-by-side, top-and-bottom, quad-buffer, checkerboard, interlaced and anaglyph stereo from a configuration file. It has an OpenXR path for headsets, whose OpenGL side is implemented for Windows only as of October 2026, so on Linux it drives 3D displays but not headsets yet.
 
 ## Media formats
@@ -232,6 +235,7 @@ The stereo spectator, designed by Daniel Campos Ramos in 2026, removes those and
 - [Cybersickness literature review](https://dl.acm.org/doi/full/10.1145/3670008) - A review of cybersickness research in the ACM Digital Library.
 - [Cybersickness in current headsets](https://link.springer.com/article/10.1007/s10055-021-00513-6) - A 2021 systematic review in *Virtual Reality* of causes, measurement and mitigation.
 - [XR Access](https://xraccess.org/about/) - The Cornell Tech consortium, founded in 2019, building accessibility resources for XR developers.
+- [SweatXR](https://github.com/EncidXVII/SweatXR) - A GPL-3.0 SteamVR overlay by EncidXVII that counts calories, active minutes and heart rate zones in any VR game, from an optional Bluetooth heart rate strap or from head and hand movement, and keeps everything in one file on the computer. In early access since November 2026; its page says the calorie numbers are estimates, that it is not a medical device, and that the Linux and Steam Frame builds are experimental.
 
 ## Enterprise and industrial VR
 
