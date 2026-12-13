@@ -124,6 +124,7 @@ Each wave of hardware brings a rush of platforms and then a wave of shutdowns, s
 - [Positional tracking](https://en.wikipedia.org/wiki/Positional_tracking) - How a headset knows where it is. Outside-in tracking watches the headset from fixed sensors in the room; inside-out puts the cameras on the headset and has it look outward, which is why current hardware ships without base stations.
 - [Eye tracking](https://en.wikipedia.org/wiki/Eye_tracking) - In headsets it is an input and a budget: knowing where the eye is looking lets the renderer spend its pixels there.
 - [Foveated rendering](https://en.wikipedia.org/wiki/Foveated_rendering) - The technique that follows from it, rendering at full detail only where the eye is pointed. Combined with sparse rendering and learned reconstruction it can cut the pixels actually drawn by an order of magnitude.
+- [FoveaXR](https://github.com/EncidXVII/FoveaXR) - A GPL-3.0 tool for Windows that adds foveated rendering to existing OpenXR and SteamVR games with variable rate shading (Direct3D 12, and Direct3D 11 on NVIDIA), fixed for any headset or driven by eye tracking where the headset shares it with PC games. In early access since November 2026; the eye-tracked mode and the Linux build are experimental.
 
 ## Open standards and formats
 
